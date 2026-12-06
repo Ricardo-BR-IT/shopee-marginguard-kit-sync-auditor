@@ -1,0 +1,32 @@
+{
+  "slug": "shopee-marginguard-kit-sync-auditor",
+  "name": "Shopee MarginGuard & Kit-Sync Auditor",
+  "platform": "shopee",
+  "niche": "Shopee Open Platform • FinOps & Inventory Reconciliation",
+  "pitch_summary": "Automates real-time net margin calculation by subtracting 20% total commission + fixed fees from gross revenue, while preventing overselling via automatic kit-component stock deduction across linked Shopee listings.",
+  "price_display": "R$ 249,90/mês",
+  "actions": [
+    "calculate_real_net_margin",
+    "sync_kit_component_inventory",
+    "reconcile_payout_discrepancies"
+  ],
+  "sample_payload": {
+    "order_id": "240512AB123456",
+    "gross_sale_amount": 150.0,
+    "shipping_subsidy_applied": true,
+    "kit_sku_mapping": {
+      "KIT_001": [
+        "SKU_A",
+        "SKU_B"
+      ]
+    },
+    "ads_spend_allocation": 12.5,
+    "tax_rate_adjustment": 0.04
+  },
+  "scopes": [
+    "seller_order",
+    "seller_product",
+    "seller_finance"
+  ],
+  "payment_url": "https://buy.stripe.com/5kQdRbaohg8G0hK8ob9N10j"
+}
